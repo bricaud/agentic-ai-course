@@ -1,0 +1,9 @@
+Ana, Bo, Carla, Deniz and Emil each give one talk, from Monday to Friday, one talk per day.
+- Carla speaks the day right after Bo.
+- Ana does not speak on Monday or Friday.
+- Emil speaks earlier in the week than Ana.
+- Deniz and Emil do not speak on consecutive days.
+- Bo does not speak on Monday.
+- Deniz speaks later in the week than Carla.
+- Deniz does not speak the day right after Ana.
+Who speaks on Wednesday?

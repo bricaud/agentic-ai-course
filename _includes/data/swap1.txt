@@ -1,0 +1,10 @@
+At the start, Ana has the key, Bo has the lamp, Carla has the coin, Deniz has the book, Emil has the ring, Farah has the map.
+1. Emil and Bo swap objects.
+2. Carla and Deniz swap objects.
+3. Farah and Bo swap objects.
+4. Carla and Deniz swap objects.
+5. Ana and Carla swap objects.
+6. Bo and Farah swap objects.
+7. Ana and Deniz swap objects.
+8. Emil and Carla swap objects.
+What does each person hold at the end? Do not use code.

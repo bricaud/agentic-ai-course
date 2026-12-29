@@ -1,0 +1,1 @@
+travel: 8185.77 NOK, food: 1318.25 NOK, equipment: 1108.75 NOK, total: 10612.77 NOK

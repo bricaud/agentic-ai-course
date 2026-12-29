@@ -1,0 +1,10 @@
+title: Agentic AI course
+description: Exercises and links for the Agentic AI lectures
+url: "https://bricaud.github.io"
+baseurl: "/agentic-ai-course"
+lang: en
+markdown: kramdown
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

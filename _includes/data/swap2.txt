@@ -1,0 +1,47 @@
+At the start, Ana has the key, Bo has the lamp, Carla has the coin, Deniz has the book, Emil has the ring, Farah has the map.
+1. Farah and Emil swap objects.
+2. Deniz and Farah swap objects.
+3. Bo and Farah swap objects.
+4. Carla looks at Bo's ring.
+5. Bo and Carla swap objects.
+6. Deniz and Bo swap objects.
+7. Emil and Farah swap objects.
+8. Deniz and Carla swap objects.
+9. Carla and Deniz swap objects.
+10. Farah asks Emil what time it is.
+11. Emil and Bo swap objects.
+12. Deniz thinks about swapping with Bo, but does not.
+13. Emil and Farah swap objects.
+14. Emil dreams of owning the coin.
+15. Emil and Ana swap objects.
+16. Deniz asks Ana what time it is.
+17. Carla and Ana swap objects.
+18. Emil and Deniz swap objects.
+19. Farah and Carla swap objects.
+20. Deniz thinks about swapping with Bo, but does not.
+21. Deniz thinks about swapping with Bo, but does not.
+22. Emil and Deniz swap objects.
+23. Bo and Farah swap objects.
+24. Emil dreams of owning the lamp.
+25. Ana and Farah swap objects.
+26. Bo and Deniz swap objects.
+27. Carla looks at Bo's key.
+28. Bo and Ana swap objects.
+29. Deniz and Carla swap objects.
+30. Carla and Farah swap objects.
+31. Farah and Deniz swap objects.
+32. Deniz asks Bo what time it is.
+33. Farah thinks about swapping with Carla, but does not.
+34. Deniz and Bo swap objects.
+35. Deniz and Emil swap objects.
+36. Bo and Farah swap objects.
+37. Carla and Ana swap objects.
+38. Bo and Deniz swap objects.
+39. Farah thinks about swapping with Deniz, but does not.
+40. Carla asks Farah what time it is.
+41. Bo and Deniz swap objects.
+42. Farah and Bo swap objects.
+43. Farah looks at Bo's map.
+44. Ana looks at Deniz's lamp.
+45. Carla and Bo swap objects.
+What does each person hold at the end? Do not use code.

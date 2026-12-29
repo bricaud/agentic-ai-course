@@ -1,0 +1,43 @@
+:root {
+  --bg: #fff; --fg: #1f2933; --muted: #5b6875; --line: #d9dfe5;
+  --box: #f4f6f8; --link: #0b5cad; --fill: #fff0b8;
+  --starter: #1b6e3c; --advanced: #9a3412;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181d; --fg: #e4e8ec; --muted: #a0abb6; --line: #36404a;
+    --box: #1f262d; --link: #7db8f5; --fill: #5a4a10;
+    --starter: #7ed09c; --advanced: #f7a57d;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 1.05rem/1.6 Lato, system-ui, sans-serif; }
+header { border-bottom: 1px solid var(--line); }
+nav, main, footer { max-width: 48rem; margin: 0 auto; padding: 0.8rem 1.2rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1.3rem; }
+nav a { text-decoration: none; }
+.home { font-weight: 700; color: var(--fg); margin-right: auto; }
+footer { color: var(--muted); font-size: 0.9rem; margin-top: 3rem; border-top: 1px solid var(--line); }
+a { color: var(--link); }
+h1, h2, h3 { line-height: 1.25; }
+h2 { margin-top: 3rem; }
+h2.starter { color: var(--starter); }
+h2.advanced { color: var(--advanced); }
+h3 { margin-top: 2.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
+th, td { text-align: left; vertical-align: top; padding: 0.4rem 0.7rem 0.4rem 0; border-bottom: 1px solid var(--line); }
+li { margin: 0.25rem 0; }
+blockquote { margin: 1rem 0; padding: 0.1rem 1rem; background: var(--box); border-radius: 6px; }
+.prompt { position: relative; margin: 1rem 0; }
+pre { background: var(--box); border: 1px solid var(--line); border-radius: 6px; margin: 1rem 0;
+  padding: 0.9rem 1rem; max-height: 22rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere;
+  font: 0.92rem/1.5 ui-monospace, Menlo, Consolas, monospace; }
+.prompt pre { margin: 0; padding-top: 2.9rem; }
+.copy { position: absolute; top: 0.5rem; right: 0.9rem; z-index: 1; cursor: pointer;
+  font: 600 0.85rem Lato, system-ui, sans-serif; padding: 0.3rem 0.8rem; border-radius: 5px;
+  border: 1px solid var(--link); background: var(--bg); color: var(--link); }
+.copy:hover, .copy:focus-visible { background: var(--link); color: var(--bg); }
+mark { background: var(--fill); color: inherit; border-radius: 3px; padding: 0 0.15em; }
+details { margin: 1rem 0; }
+summary { cursor: pointer; color: var(--link); }

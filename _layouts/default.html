@@ -12,9 +12,16 @@
 <header>
 <nav>
 <a class="home" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+{% if page.url contains '/harness/' %}
+<a href="{{ '/harness/setup.html' | relative_url }}">Get ready</a>
+<a href="{{ '/harness/part1.html' | relative_url }}">Part 1</a>
+<a href="{{ '/harness/part2.html' | relative_url }}">Part 2</a>
+<a href="{{ '/harness/resources.html' | relative_url }}">Links</a>
+{% elsif page.url contains '/prompting/' %}
 <a href="{{ '/prompting/part1.html' | relative_url }}">Part 1</a>
 <a href="{{ '/prompting/part2.html' | relative_url }}">Part 2</a>
 <a href="{{ '/prompting/resources.html' | relative_url }}">Links</a>
+{% endif %}
 </nav>
 </header>
 <main>
